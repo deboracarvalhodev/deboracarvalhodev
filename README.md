@@ -3,9 +3,9 @@
 <table>
 <tr>
 
-<td width="60%">
+<td width="80%">
 
-# Hi!
+# Hi there!
 
 <img 
   src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=800&color=FF69B4&center=false&vCenter=true&width=600&lines=Eu+sou+Full+Stack+Developer;Eu+sou+Data+Analytics" 
@@ -21,7 +21,7 @@ Desenvolvedora focada em aplicações full stack, análise de dados e interfaces
 <td width="40%">
 
 <img 
-  src="./assets/profile-logo.png"
+  src="./assets/pink-bird.png"
   width="320px"
 />
 
